@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <project name="PixelExperience-Devices/device_motorola_potter"
+           path="device/motorola/potter"
+           remote="github"
+           revision="ten" />
+
+  <project name="PixelExperience-Devices/kernel_motorola_msm8953"
+           path="kernel/motorola/msm8953"
+           remote="github"
+           revision="ten" />
+
+</manifest>

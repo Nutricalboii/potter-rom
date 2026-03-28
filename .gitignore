@@ -1,0 +1,13 @@
+vendor/motorola/potter/proprietary/*
+out/
+*.img
+*.zipvendor/motorola/potter/proprietary/*
+*.img
+*.zip
+out/
+*.img
+*.zip
+out/
+.repo/
+*.log
+*.tmp
